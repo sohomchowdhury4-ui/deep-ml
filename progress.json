@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-04T12:55:45.532Z",
+  "generated_at": "2026-11-30T19:41:16.455Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -169,6 +169,19 @@
       "last_pushed_at": "2026-11-04T12:55:44.607Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:356": {
+      "kind": "problem",
+      "id": "356",
+      "title": "Label Encoding for Ordinal Variables",
+      "difficulty": "easy",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/356",
+      "path": "problems/0356-label-encoding-for-ordinal-variables",
+      "first_solved_at": "2026-11-30T19:41:15.514Z",
+      "last_pushed_at": "2026-11-30T19:41:15.514Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
