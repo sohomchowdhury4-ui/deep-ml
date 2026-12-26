@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:10:40.664Z",
+  "generated_at": "2026-12-26T04:36:29.672Z",
   "items": {
     "problem:14": {
       "kind": "problem",
@@ -247,6 +247,19 @@
       "last_pushed_at": "2026-12-24T16:10:39.757Z",
       "language": "python",
       "lines": 31
+    },
+    "problem:708": {
+      "kind": "problem",
+      "id": "708",
+      "title": "Bernoulli Masking Schedule for Masked Token Prediction",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/708",
+      "path": "problems/0708-bernoulli-masking-schedule-for-masked-token-prediction",
+      "first_solved_at": "2026-12-26T04:36:27.626Z",
+      "last_pushed_at": "2026-12-26T04:36:27.626Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
